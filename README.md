@@ -59,56 +59,6 @@ The interest is calculated using the following formula:
 3. `UpSave` also wraps the original account and provides a different interest rate and benefit.
 4. The program displays the account information, interest rate, computed balance, and benefits.
 
-In the main program, GSave and UpSave are demonstrated separately using the same original Savings Account.
-
-## How to Run
-
-**Prerequisites:**
-- Java Development Kit (JDK) installed.
-- A Java IDE or terminal.
-
-**Using the terminal:**
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/eoh-navi/LA_DecoratorPattern.git
-```
-
-2. Navigate to the project folder:
-
-```bash
-cd LA_DecoratorPattern
-```
-
-3. Navigate to the Java source folder:
-
-```bash
-cd DecoratorPattern
-```
-
-4. Compile the Java files:
-
-```bash
-javac *.java
-```
-
-5. Run the application:
-
-```bash
-java Cimb
-```
-
-## Key Concepts Demonstrated
-
-- Interfaces and abstraction
-- Object composition
-- Inheritance through interfaces
-- Method overriding
-- Encapsulation
-- Structural Design Patterns
-- Adding features through decorators
-
 ## Purpose
 
 This project was created as a practical demonstration of the Decorator Design Pattern using Java. It shows how different account features and behaviors can be added to an existing bank account without directly modifying its original implementation.
