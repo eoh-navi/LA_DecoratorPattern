@@ -4,8 +4,8 @@ public class Cimb {
 	
 		SavingsAccount account = new SavingsAccount();
 	
-		account.setAccountNumber(1234);
-		account.setAccountName("Juan Dela Cruz");
+		account.setAccountNumber(6789);
+		account.setAccountName("Edmund Januyan");
 		account.setBalance(10000.0);
 	
 		System.out.println(account.showInfo());
